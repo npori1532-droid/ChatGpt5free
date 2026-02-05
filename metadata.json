@@ -1,0 +1,8 @@
+{
+  "name": "ChatGPT5FREE",
+  "description": "A high-performance, professional AI chat interface powered by advanced Gemini models, featuring 3D animations and developer branding.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
